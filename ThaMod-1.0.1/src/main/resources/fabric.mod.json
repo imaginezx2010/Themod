@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "thamod",
+  "version": "${version}",
+  "name": "Tha Mod",
+  "description": "PEARL + WIND COMBO. One key. Double power. Throws an Ender Pearl, then a Wind Charge, then restores your slot.",
+  "authors": ["Tha Mod"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/thamod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.thamod.ThaMod"],
+    "client": ["dev.thamod.ThaModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": ">=0.152.2"
+  }
+}
